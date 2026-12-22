@@ -6,3 +6,17 @@ let order = [
   { itemName: "Hot Coffee", quantity: 2, unitPricePence: 100 },
   { itemName: "Hash Brown", quantity: 4, unitPricePence: 40 },
 ];
+
+console.log("QTY     ITEM                TOTAL");
+
+let total = 0;
+
+for (const item of order) {
+  const { quantity,itemName, unitPricePence } = item;
+
+  const lineTotal = quantity * unitPricePence;
+  total += lineTotal;
+
+console.log(`${String(quantity).padEnd(8)}${itemName.padEnd(20)}${(lineTotal / 100).toFixed(2)}`);}
+
+console.log(`\nTotal: ${(total / 100).toFixed(2)}`)
