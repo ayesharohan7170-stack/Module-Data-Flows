@@ -14,7 +14,6 @@ console.log(`Batman is ${firstName}, ${lastName}`);
 The program above will print `Batman is Bruce Wayne`.
 
 This is more concise than doing this without object destructuring:
-
 ```js
 let person = {
   firstName: "Bruce",
@@ -22,7 +21,7 @@ let person = {
 };
 
 let firstName = person.firstName;
-let lastName = person.lastName;
+let lastName = person.lastName;git 
 
 console.log(`Batman is ${firstName}, ${lastName}`);
 ```
